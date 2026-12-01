@@ -109,6 +109,7 @@ describe("check-bot-api --check", () => {
     ]);
     assert.equal(result.status, 1);
     assert.match(result.stderr, /live Bot API 10\.5 is newer than pinned 10\.4/);
+    assert.doesNotMatch(result.stderr, /method removed|type removed/);
   });
 
   it("fails on a changed method set with the missing name", () => {

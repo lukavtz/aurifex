@@ -296,11 +296,16 @@ function compare(live, contract) {
   const [pinnedMajor, pinnedMinor] = pinned.botApiVersion.split(".").map(Number);
   const versionDelta = compareVersion(live.version, { major: pinnedMajor, minor: pinnedMinor });
   if (versionDelta > 0) {
+    // The changelog block describes one release, not the cumulative surface.
+    // Comparing sets across versions reports every previous item as removed.
     diffs.push(`live Bot API ${live.version.raw} is newer than pinned ${pinned.botApiVersion}`);
-  } else if (versionDelta < 0) {
+    return diffs;
+  }
+  if (versionDelta < 0) {
     diffs.push(
       `pinned contract ${pinned.botApiVersion} is newer than live Bot API ${live.version.raw}`,
     );
+    return diffs;
   }
   const methods = setDiff(pinned.methods, live.methods);
   for (const name of methods.missing)
