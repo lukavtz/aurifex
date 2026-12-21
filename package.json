@@ -70,9 +70,9 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/cordis": "4.2.1",
     "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
-    "@deepseek-ai/schemastery": "3.19.0"
+    "@deepseek-ai/schemastery": "3.20.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis": {
@@ -86,18 +86,18 @@
     }
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/cordis": "4.2.1",
     "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
-    "@deepseek-ai/schemastery": "3.19.0",
-    "@modelcontextprotocol/server": "2.5.0",
-    "@oh-my-pi/pi-coding-agent": "19.4.11",
+    "@deepseek-ai/schemastery": "3.20.1",
+    "@modelcontextprotocol/server": "2.6.0",
+    "@oh-my-pi/pi-coding-agent": "19.8.1",
     "zod": "^4.6.7",
     "@types/node": "^24.19.5",
     "ajv": "8.20.0",
     "autocannon": "9.0.0",
-    "fast-check": "4.11.0",
-    "oxlint": "^1.97.0",
-    "prettier": "^3.10.2",
+    "fast-check": "5.0.1",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "typescript": "5.9.3"
   },
   "packageManager": "pnpm@12.18.0",
